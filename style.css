@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ffd6e8, #ffe6eb);
+}
+
+/* Floating hearts background */
+#heartCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+
+/* Floating love words */
+.name {
+  position: absolute;
+  font-size: 22px;
+  color: #ff5c8a;
+  font-weight: bold;
+  opacity: 0.8;
+  animation: floatText 10s linear infinite;
+  user-select: none;
+}
+
+@keyframes floatText {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(-60px) scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.8;
+  }
+}
+
+/* Floating image */
+#mainImage {
+  width: 320px;
+  height: 420px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(255, 105, 180, 0.3);
+  cursor: pointer;
+  transition: all 0.8s ease-in-out;
+  position: absolute;
+  z-index: 5;
+}
+
+#mainImage:hover {
+  transform: scale(1.05) rotate(1deg);
+}
+
+/* Sorry message */
+#sorryMessage {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.7);
+  padding: 10px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(255, 105, 180, 0.2);
+  text-align: center;
+  font-size: 18px;
+}
+
+#sorryMessage h2 {
+  margin: 5px 0;
+  font-size: 22px;
+  color: #ff4d6d;
+}
+
+#sorryMessage p {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+}
